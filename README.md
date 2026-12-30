@@ -19,45 +19,19 @@
   3. Keep two cells per row. If a row now has three, put </tr><tr> before the third.
 
   Covers ready to use, in assets/projects/:
-    code.svg  name-tag.svg  animal-robot.svg  jump-game.svg  line-follower.svg  rescue-robot.svg
+    code.svg  robotic-arm.svg  name-tag.svg  animal-robot.svg  jump-game.svg  line-follower.svg  rescue-robot.svg
   Your own photo or GIF works too. 924 x 524 pixels matches the others.
 -->
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/projects/name-tag.svg" width="100%" alt="An orange name tag reading Engineer, swinging on a key ring">
-      <h3>My Engineer Name Tag</h3>
-      <p>A personal name tag or keychain, designed from shapes, holes and text, then 3D printed.</p>
-      <p><code>Tinkercad</code> <code>3D printing</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/projects/animal-robot.svg" width="100%" alt="A blue crocodile robot on wheels, snapping its jaw at an orange block">
-      <h3>Moving Animal Robot</h3>
-      <p>A robot animal, such as a crocodile with a snapping jaw, that moves when its sensor sees a colour.</p>
-      <p><code>Robotics</code> <code>Colour sensor</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/projects/jump-game.svg" width="100%" alt="A square game character jumping over an orange pipe">
-      <h3>Jump Game</h3>
-      <p>An original jump game, brought to life by snapping code blocks together.</p>
-      <p><code>Scratch</code> <code>Game design</code></p>
-    </td>
-    <td width="50%" valign="top">
-      <img src="assets/projects/line-follower.svg" width="100%" alt="An orange robot dancing on a track, with music notes around it">
-      <h3>Line Follower &amp; Music Show</h3>
-      <p>Robots that follow a track and avoid obstacles, then perform a music and dance routine.</p>
-      <p><code>Robotics</code> <code>Sensors</code></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="assets/projects/rescue-robot.svg" width="100%" alt="A tracked rescue robot lifting a box past a traffic cone">
-      <h3>Rescue Robot Challenge</h3>
-      <p>Team-built robots that “rescue” items from a course, presented to parents at the showcase.</p>
-      <p><code>Robotics</code> <code>Teamwork</code></p>
+      <img src="assets/projects/robotic-arm.svg" width="100%" alt="A black robotic arm with a red and black gripper picking up a block, beside four turning knobs">
+      <h3>Robotic Arm</h3>
+      <p>A 3D-printed arm with four joints that follows your hand signs through a webcam. Four knobs, one per joint, let you take over at any moment.</p>
+      <p>A companion app tells plastic, metal, paper and cardboard apart by surface texture instead of colour. It got 12 of 14 test trials right.</p>
+      <p><code>Arduino</code> <code>Python</code> <code>OpenCV</code> <code>3D printing</code></p>
+      <p><sub>Internship project, winter 2026</sub></p>
     </td>
     <!-- Next project: paste new cells above this line -->
     <td width="50%" valign="top">
