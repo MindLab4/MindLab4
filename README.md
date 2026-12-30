@@ -26,8 +26,8 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/projects/robotic-arm.svg" width="100%" alt="A black robotic arm with a red and black gripper picking up a block, beside four turning knobs">
-      <h3>Robotic Arm</h3>
+      <a href="https://github.com/MindLab4/robotic-arm"><img src="assets/projects/robotic-arm.svg" width="100%" alt="A black robotic arm with a red and black gripper picking up a block, beside four turning knobs"></a>
+      <h3><a href="https://github.com/MindLab4/robotic-arm">Robotic Arm</a></h3>
       <p>A 3D-printed arm with four joints that follows your hand signs through a webcam. Four knobs, one per joint, let you take over at any moment.</p>
       <p>A companion app tells plastic, metal, paper and cardboard apart by surface texture instead of colour. It got 12 of 14 test trials right.</p>
       <p><code>Arduino</code> <code>Python</code> <code>OpenCV</code> <code>3D printing</code></p>
