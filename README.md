@@ -31,7 +31,7 @@
       <p>A 3D-printed arm with four joints that follows your hand signs through a webcam. Four knobs, one per joint, let you take over at any moment.</p>
       <p>A companion app tells plastic, metal, paper and cardboard apart by surface texture instead of colour. It got 12 of 14 test trials right.</p>
       <p><code>Arduino</code> <code>Python</code> <code>OpenCV</code> <code>3D printing</code></p>
-      <p>Student: <strong>Ramah Basher</strong><br>Mentor: <strong>Hazem Abdullah</strong></p>
+      <p>Student: <strong>Ramah Bashar Masoud</strong><br>Mentor: <strong>Hazem Abdullah</strong></p>
       <p><sub>Internship project, winter 2026</sub></p>
     </td>
     <!-- Next project: paste new cells above this line -->
