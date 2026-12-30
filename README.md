@@ -38,7 +38,7 @@
     <td width="50%" valign="top">
       <img src="assets/projects/self-learning-arm.svg" width="100%" alt="An orange robotic arm lifting a red block, beside a chart whose line climbs as the arm learns">
       <h3>Self-Learning Robotic Arm</h3>
-      <p>A 3D-printed arm that teaches itself to pick things up. Nobody programs its moves: it practises in a simulator until it can find a cube, grip it and lift it.</p>
+      <p>A 3D-printed arm that teaches itself to pick things up. Nobody programs its moves: it practises in a simulator until it can reach a cube, grip it and lift it.</p>
       <p>In simulation it picked up the cube in all 300 test attempts under normal conditions. Building the real arm comes next.</p>
       <p><code>Python</code> <code>MuJoCo</code> <code>Reinforcement learning</code> <code>3D printing</code></p>
       <p><sub>In progress, winter 2026</sub></p>
